@@ -1,8 +1,3 @@
-<a href="ar:KernelSU-Next" class="wikilink"
-title="ar:KernelSU-Next">ar:KernelSU-Next</a>
-<a href="zh-cn:KernelSU-Next" class="wikilink"
-title="zh-cn:KernelSU-Next">zh-cn:KernelSU-Next</a>
-
 # Setup Guide
 
 Credit: [Maxsteel](https://github.com/maxsteeel) (KSUN legacy dev)\
