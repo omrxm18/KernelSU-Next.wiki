@@ -6,7 +6,7 @@ Credit:
   project](https://github.com/inforcqb/susfs4ksu-lkm)
 - [susfs-lkm for x64](https://github.com/ymuuuu/susfs4ksu-lkm-x64)
 
-Git Repository: <https://git.x01.dpdns.org/susfs4ksu-lkm-x64.git>
+Git Repository: <https://github.com/omrxm18/susfs4ksu-lkm-x64>
 
 if you encounter any issues submit it on: [Issue
 Tracker](https://issues.x01.dpdns.org/projects/susfs4ksu-lkm-x64-waydroid)
